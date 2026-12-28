@@ -60,7 +60,7 @@ DIRECTDATA_BASE_URL = "https://apiv3.directd.com.br"
 # Checkout de assinatura (franquia mensal R$ 289,80)
 PAYMENT_HANDLE = "droppfy"
 # URL pública do worker (usada nos webhooks da InfinitePay)
-IANF_URL = "https://ianf.contatodroppfy.workers.dev"
+IANF_URL = "https://ianf.argongestao.com"
 # Sincronização de vendas com o núcleo legado (AWS Lambda, repo ianf-br)
 LAMBDA_SYNC_URL = "https://4djefisdvvgqv4jl3j5x35mssi0vxfmv.lambda-url.sa-east-1.on.aws/"
 
